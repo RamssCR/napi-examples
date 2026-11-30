@@ -1,0 +1,26 @@
+{
+  "name": "node-playground",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install": "cmake-js compile",
+    "try": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "cmake-js": "^8.0.0",
+    "node-addon-api": "^8.9.2"
+  },
+  "dependencies": {
+    "bindings": "^1.5.0"
+  },
+  "binary": {
+    "napi_versions": [
+      7
+    ]
+  }
+}
