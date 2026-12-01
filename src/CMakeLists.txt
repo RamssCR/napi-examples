@@ -6,6 +6,7 @@ add_library(Core STATIC
     core/array.cpp
     core/arraybuffer.cpp
     core/number.cpp
+        core/callback.cpp
 )
 
 set_target_properties(Core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -25,6 +26,7 @@ add_library(Bindings SHARED
     bindings/array.cpp
     bindings/arraybuffer.cpp
         bindings/number.cpp
+        bindings/callback.cpp
 )
 
 execute_process(COMMAND node -p "require('node-addon-api').include"
