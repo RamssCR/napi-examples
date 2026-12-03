@@ -1,6 +1,8 @@
 import bindings from 'bindings'
 
-const { doubleUp } = bindings('Bindings')
+const { reducer } = bindings('Bindings')
 
-const value = 155
-doubleUp(value, (result) => { console.log(`${value} -> ${result}`) }) // 155 -> 310
+const numbers = new Int32Array([10, 20, 30, 40, 50])
+const result = await reducer(numbers)
+
+console.log(result)
