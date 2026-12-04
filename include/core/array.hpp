@@ -3,5 +3,5 @@
 #include <span>
 
 namespace Array {
-    std::array<int, 4> rotate(std::span<int> angles, int rotation);
+    std::array<int, 4> rotate(std::span<const int> angles, int rotation);
 }
