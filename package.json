@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "install": "cmake-js compile",
-    "try": "node index.js"
+    "try": "node index.js",
+    "test": "node --test"
   },
   "keywords": [],
   "author": "",
